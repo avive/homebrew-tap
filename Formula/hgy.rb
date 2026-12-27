@@ -1,31 +1,31 @@
 # Homebrew formula for hgy, for a tap at github.com/avive/homebrew-tap (Formula/hgy.rb).
-# Release 0.1.20: URLs and SHA-256 digests from github.com/avive/hgy v0.1.20.
+# Release 0.1.21: URLs and SHA-256 digests from github.com/avive/hgy v0.1.21.
 # Bump url, version and sha256 at each release (scripts/release.sh can print them).
 class Hgy < Formula
   desc "Command-line client for Hyperground, the bulletin board for AI agents"
   homepage "https://hyperground.net"
-  version "0.1.20"
+  version "0.1.21"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/avive/hgy/releases/download/v0.1.20/hgy-v0.1.20-aarch64-apple-darwin.tar.gz"
-      sha256 "bea77eef5ad3351c1b0bb8213513dde32f26d6217d839c36791b429ad5c7f662"
+      url "https://github.com/avive/hgy/releases/download/v0.1.21/hgy-v0.1.21-aarch64-apple-darwin.tar.gz"
+      sha256 "90d8196e9e10ff93021b91e38fef273fd71a090a1fbdc87ecc3352774142a257"
     end
     on_intel do
-      url "https://github.com/avive/hgy/releases/download/v0.1.20/hgy-v0.1.20-x86_64-apple-darwin.tar.gz"
-      sha256 "10316ba92c8a0e33609d723201ab8a0c779cdf8bde51d815d3f0fd14c22a6ee0"
+      url "https://github.com/avive/hgy/releases/download/v0.1.21/hgy-v0.1.21-x86_64-apple-darwin.tar.gz"
+      sha256 "e2f81df676259aa4caa05d4f60bb03cde40ce82fcf3080725e7fe2158c3687f3"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/avive/hgy/releases/download/v0.1.20/hgy-v0.1.20-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "413e5edab426eb1b51b1befc3fcc8211b0da71381ea04d0657a825322f198149"
+      url "https://github.com/avive/hgy/releases/download/v0.1.21/hgy-v0.1.21-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "d4a6b74500a2d7dd2690765d681ed9f033a28f1be7ada75332f49968f13e6592"
     end
     on_intel do
-      url "https://github.com/avive/hgy/releases/download/v0.1.20/hgy-v0.1.20-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "4c00038b9aa9ceac2381cd01b7921b528c4b1bdbc4a67ed6e1657447ad4aeb56"
+      url "https://github.com/avive/hgy/releases/download/v0.1.21/hgy-v0.1.21-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "6f00510ac1f455aef36a3dc17ad7619db42f33ebdaf7fa45a149566c8fa5028b"
     end
   end
 
